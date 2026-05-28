@@ -1,0 +1,126 @@
+[
+  {
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "wall_s": 433.7,
+    "exit_code": 0,
+    "report_path": "benchmark\\results\\eval_meta-llama_Llama-3.3-70B-Instruct.md",
+    "headlines": {
+      "route_accuracy": {
+        "got": 29,
+        "of": 31
+      },
+      "tool_accuracy": {
+        "got": 30,
+        "of": 31
+      },
+      "answer_pass": {
+        "got": 31,
+        "of": 31
+      },
+      "oos_recall": {
+        "got": 6,
+        "of": 6
+      },
+      "oos_fp": {
+        "got": 0,
+        "of": 25
+      },
+      "total_cost_usd": 0.0253,
+      "total_tokens": 188247
+    },
+    "console_tail": "  -> [-TA] route=structured tools=['get_examples', 'get_examples', 'get_examples', 'summarize_category'] cost=$0.00245 20.8s\n\n[31/31] X3 — Find rows where the user mentioned 'address' and rows where the user mentioned '\n  -> [RTA] route=structured tools=['search_text', 'search_text', 'search_text'] cost=$0.00222 27.4s\n\nReport written to G:\\האחסון שלי\\learning\\Nebius\\From AI model to AI Product\\Ex3\\evaluation_results.md\n\n=== Headline ===\n  route   29/31\n  tools   30/31\n  answer  31/31\n  cost    $0.0253"
+  },
+  {
+    "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+    "wall_s": 69.2,
+    "exit_code": 0,
+    "report_path": "benchmark\\results\\eval_Qwen_Qwen3-30B-A3B-Instruct-2507.md",
+    "headlines": {
+      "route_accuracy": {
+        "got": 29,
+        "of": 31
+      },
+      "tool_accuracy": {
+        "got": 26,
+        "of": 31
+      },
+      "answer_pass": {
+        "got": 27,
+        "of": 31
+      },
+      "oos_recall": {
+        "got": 6,
+        "of": 6
+      },
+      "oos_fp": {
+        "got": 0,
+        "of": 25
+      },
+      "total_cost_usd": 0.0168,
+      "total_tokens": 153442
+    },
+    "console_tail": "  -> [-TA] route=structured tools=['get_examples', 'get_examples', 'get_examples', 'summarize_category', 'summarize_category', 'summarize_category'] cost=$0.00129 6.5s\n\n[31/31] X3 — Find rows where the user mentioned 'address' and rows where the user mentioned '\n  -> [RTA] route=structured tools=['search_text', 'search_text'] cost=$0.00094 1.7s\n\nReport written to G:\\האחסון שלי\\learning\\Nebius\\From AI model to AI Product\\Ex3\\evaluation_results.md\n\n=== Headline ===\n  route   29/31\n  tools   26/31\n  answer  27/31\n  cost    $0.0168"
+  },
+  {
+    "model": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+    "wall_s": 84.0,
+    "exit_code": 0,
+    "report_path": "benchmark\\results\\eval_Qwen_Qwen3-235B-A22B-Instruct-2507.md",
+    "headlines": {
+      "route_accuracy": {
+        "got": 29,
+        "of": 31
+      },
+      "tool_accuracy": {
+        "got": 31,
+        "of": 31
+      },
+      "answer_pass": {
+        "got": 27,
+        "of": 31
+      },
+      "oos_recall": {
+        "got": 6,
+        "of": 6
+      },
+      "oos_fp": {
+        "got": 0,
+        "of": 25
+      },
+      "total_cost_usd": 0.0334,
+      "total_tokens": 165412
+    },
+    "console_tail": "  -> [-TA] route=structured tools=['get_examples', 'get_examples', 'get_examples', 'summarize_category', 'summarize_category', 'summarize_category'] cost=$0.00238 7.0s\n\n[31/31] X3 — Find rows where the user mentioned 'address' and rows where the user mentioned '\n  -> [RTA] route=structured tools=['search_text', 'search_text'] cost=$0.00184 4.6s\n\nReport written to G:\\האחסון שלי\\learning\\Nebius\\From AI model to AI Product\\Ex3\\evaluation_results.md\n\n=== Headline ===\n  route   29/31\n  tools   31/31\n  answer  27/31\n  cost    $0.0334"
+  },
+  {
+    "model": "openai/gpt-oss-120b-fast",
+    "wall_s": 124.9,
+    "exit_code": 0,
+    "report_path": "benchmark\\results\\eval_openai_gpt-oss-120b-fast.md",
+    "headlines": {
+      "route_accuracy": {
+        "got": 29,
+        "of": 31
+      },
+      "tool_accuracy": {
+        "got": 31,
+        "of": 31
+      },
+      "answer_pass": {
+        "got": 24,
+        "of": 31
+      },
+      "oos_recall": {
+        "got": 6,
+        "of": 6
+      },
+      "oos_fp": {
+        "got": 0,
+        "of": 25
+      },
+      "total_cost_usd": 0.0498,
+      "total_tokens": 226117
+    },
+    "console_tail": "  -> [-TA] route=structured tools=['get_examples', 'get_examples', 'list_categories', 'list_categories', 'list_categories', 'list_categories', 'get_examples'] cost=$0.00384 7.7s\n\n[31/31] X3 — Find rows where the user mentioned 'address' and rows where the user mentioned '\n  -> [RTA] route=structured tools=['search_text', 'search_text', 'search_text', 'count_rows'] cost=$0.00449 6.3s\n\nReport written to G:\\האחסון שלי\\learning\\Nebius\\From AI model to AI Product\\Ex3\\evaluation_results.md\n\n=== Headline ===\n  route   29/31\n  tools   31/31\n  answer  24/31\n  cost    $0.0498"
+  }
+]

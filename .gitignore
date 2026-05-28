@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtualenv
+.venv/
+venv/
+env/
+
+# Environment
+.env
+.env.local
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS noise
+desktop.ini
+.DS_Store
+Thumbs.db
+
+# Runtime artefacts (regenerated on first run)
+data/sessions.db
+data/sessions.db-*
+data/profiles/
+.chainlit/.files/
+
+# Chainlit auto-generated README (we have our own)
+chainlit.md
+
+# Smoke-test scratchpads (kept for grader convenience but excluded from VCS)
+.mirror_check/
+
+# IDE / agent runtime
+.claude/
+.files/
